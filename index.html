@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Please Enter Your Details</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 20px;
+            font-size: 16px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        fieldset {
+            background-color: #ffffe4; /* Pale yellow background */
+            border: 4px solid lightpink; /* Thick pink border */
+            margin-bottom: 15px;
+            padding: 15px;
+        }
+
+        legend {
+            background-color: transparent;
+            padding: 0 5px;
+        }
+
+        .row {
+            margin-bottom: 12px;
+        }
+
+        .label-col {
+            display: inline-block;
+            width: 140px;
+            vertical-align: top;
+        }
+
+        input[type="text"], 
+        input[type="email"], 
+        input[type="date"], 
+        input[type="number"] {
+            width: 200px;
+        }
+
+        input[type="color"] {
+            width: 50px;
+            height: 25px;
+            padding: 1px;
+        }
+
+        textarea {
+            width: 350px;
+            height: 80px;
+            resize: both;
+        }
+
+        .inline-label {
+            margin-right: 15px;
+        }
+
+        /* Styling for the red and purple label indicators */
+        .badge-red {
+            background-color: red;
+            color: white;
+            padding: 1px 4px;
+        }
+
+        .badge-purple {
+            background-color: purple;
+            color: white;
+            padding: 1px 4px;
+        }
+
+        /* Checkbox section specific spacing */
+        .method-title {
+            margin-bottom: 5px;
+            margin-top: 15px;
+        }
+
+        button[type="submit"] {
+            padding: 3px 10px;
+            margin-top: 5px;
+            background-color: #e0e0e0;
+            border: 1px solid #777;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Please Enter Your Details</h1>
+
+    <form action="#" method="post">
+        
+        <fieldset>
+            <legend>Your face:</legend>
+            <div class="row">
+                <span class="label-col">Your Image</span>
+                <input type="file" id="image" name="image">
+            </div>
+            <div class="row" style="margin-top: 20px;">
+                <span>Image Preview</span>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Your General Details</legend>
+            
+            <div class="row">
+                <label class="label-col" for="name">Name :</label>
+                <input type="text" id="name" name="name" placeholder="Your name">
+            </div>
+            
+            <div class="row">
+                <span class="label-col">Gender:</span>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male" class="inline-label">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </div>
+            
+            <div class="row">
+                <label class="label-col" for="age">Age :</label>
+                <input type="number" id="age" name="age" value="20">
+            </div>
+            
+            <div class="row">
+                <label class="label-col" for="dob">Date Of Birth:</label>
+                <input type="date" id="dob" name="dob">
+            </div>
+            
+            <div class="row">
+                <label class="label-col" for="color">favourite color:</label>
+                <input type="color" id="color" name="color" value="#000000">
+            </div>
+            
+            <div class="row">
+                <label class="label-col" for="country">Which Country:</label>
+                <input type="text" id="country" name="country">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Your Indicators</legend>
+            
+            <div class="row">
+                <span class="label-col">Height:</span>
+                <span class="badge-red">Short</span>
+                <input type="range" id="height" name="height" min="1" max="100">
+                <span class="badge-purple">Tall</span>
+            </div>
+            
+            <div class="row">
+                <span class="label-col">Salary:</span>
+                <span class="badge-red">Poor</span>
+                <input type="range" id="salary" name="salary" min="1" max="100">
+                <span class="badge-purple">Rich</span>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Your Contact Information</legend>
+            
+            <div class="row">
+                <label class="label-col" for="email">Email:</label>
+                <input type="email" id="email" name="email">
+            </div>
+            
+            <div class="row">
+                <label class="label-col" for="mobile">Mobile:</label>
+                <input type="text" id="mobile" name="mobile">
+            </div>
+            
+            <div class="row">
+                <label class="label-col" for="address">Address:</label>
+                <textarea id="address" name="address"></textarea>
+            </div>
+            
+            <div class="method-title">Method of Contacting You</div>
+            <div class="row">
+                <input type="checkbox" id="contact_email" name="contact_method" value="email">
+                <label for="contact_email" class="inline-label">Email</label>
+                
+                <input type="checkbox" id="contact_watsapp" name="contact_method" value="watsapp">
+                <label for="contact_watsapp" class="inline-label">Watsapp</label>
+                
+                <input type="checkbox" id="contact_inapp" name="contact_method" value="inapp">
+                <label for="contact_inapp">In-app Chat</label>
+            </div>
+        </fieldset>
+
+        <button type="submit">submit</button>
+    </form>
+
+</body>
+</html>
